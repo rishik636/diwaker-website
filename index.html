@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poojar Estates | Editorial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <div class="loader-overlay">
+        <div class="counter">0</div>
+        <div class="loader-line"></div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="brand">IDT<span class="dot">.</span>25</div>
+        <div class="nav-center">
+            <a href="#hero" class="magnetic">Index</a>
+            <a href="#context" class="magnetic">Site</a>
+            <a href="#problem" class="magnetic">Issues</a>
+            <a href="#solution" class="magnetic">Vision</a>
+        </div>
+        <button class="theme-toggle magnetic" id="themeBtn">DARK MODE</button>
+    </nav>
+
+    <main>
+
+        <header id="hero" class="section">
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-text">
+                        <div class="mask"><h1 class="reveal-text">Restoring</h1></div>
+                        <div class="mask"><h1 class="reveal-text"><i>Urban</i> Balance</h1></div>
+                        <div class="mask"><p class="reveal-text delay-1">A strategic landscape intervention.</p></div>
+                    </div>
+                    <div class="hero-meta fade-in delay-2">
+                        <span>EST. 2025</span>
+                        <span>BENGALURU</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-img-wrapper parallax-wrap">
+                <img src="problem.jpg" alt="Hero Atmosphere">
+            </div>
+        </header>
+
+        <section id="context" class="section border-top">
+            <div class="container grid-sidebar">
+                <div class="sidebar-sticky">
+                    <span class="label">01 — The Context</span>
+                    <div class="mask"><h2>Spatial<br>Analysis</h2></div>
+                </div>
+                <div class="content-col">
+                    <p class="big-p">Located in Srinivaspura, the park serves as a critical green lung. Satellite analysis reveals fractures in the infrastructure.</p>
+                    
+                    <div class="image-reveal magnetic-img">
+                        <img src="map.jpg" alt="Map">
+                        <div class="img-badge">SATELLITE</div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <h4>LATITUDE</h4>
+                            <p>12.902° N</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4>LONGITUDE</h4>
+                            <p>77.513° E</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="problem" class="section border-top bg-contrast">
+            <div class="container">
+                <div class="center-head">
+                    <span class="label">02 — Critical Issues</span>
+                    <h2>System Failure</h2>
+                </div>
+
+                <div class="stack-area">
+                    <div class="stack-card card-1">
+                        <div class="card-content">
+                            <span class="card-id">01</span>
+                            <h3>Vector Risk</h3>
+                            <p>Stagnant water creating mosquito breeding grounds.</p>
+                        </div>
+                    </div>
+                    <div class="stack-card card-2">
+                        <div class="card-content">
+                            <span class="card-id">02</span>
+                            <h3>Soil Toxicity</h3>
+                            <p>Drainage seepage compromising vegetation health.</p>
+                        </div>
+                    </div>
+                    <div class="stack-card card-3">
+                        <div class="card-content">
+                            <span class="card-id">03</span>
+                            <h3>Air Quality</h3>
+                            <p>Persistent odors affecting resident well-being.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="full-img reveal-scroll">
+                    <img src="problem.jpg" alt="Evidence">
+                </div>
+            </div>
+        </section>
+
+        <section id="solution" class="section border-top">
+            <div class="container grid-sidebar">
+                <div class="sidebar-sticky">
+                    <span class="label">03 — Strategy</span>
+                    <div class="mask"><h2>Design<br>Response</h2></div>
+                </div>
+                <div class="content-col">
+                    <div class="blueprint-wrap magnetic-img">
+                        <img src="solution.jpg" alt="Blueprint">
+                    </div>
+                    
+                    <div class="list-wrap">
+                        <div class="list-item">
+                            <span class="phase">PHASE A</span>
+                            <h4>Containment Protocol</h4>
+                            <p>Reinforced concrete slabs & eco-disinfectants.</p>
+                        </div>
+                        <div class="list-item">
+                            <span class="phase">PHASE B</span>
+                            <h4>Green Buffer Zone</h4>
+                            <p>Bamboo plantation for natural air filtration.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="section border-top center-align">
+            <div class="container">
+                <span class="label">04 — Operatives</span>
+                <h2>The Team</h2>
+                
+                <div class="team-photo-frame reveal-scroll">
+                    <img src="team.jpg" alt="Team">
+                </div>
+                
+                <div class="footer-info">
+                    <p>Filed by KVS Komei & Team</p>
+                    <h1 class="giant-logo">IDT.25</h1>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
