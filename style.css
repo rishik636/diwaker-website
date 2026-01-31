@@ -66,6 +66,7 @@ body.hovering .cursor-outline { width: 60px; height: 60px; background: rgba(255,
 /* --- 5. HERO SECTION --- */
 .section { padding: 120px 50px; position: relative; }
 #hero { min-height: 100vh; padding-top: 150px; display: flex; flex-direction: column; }
+.container { max-width: 1400px; margin: 0 auto; }
 
 .hero-text h1 {
     font-family: var(--font-serif); font-size: 7vw; line-height: 0.9;
@@ -109,7 +110,7 @@ h2 { font-family: var(--font-serif); font-size: 4rem; line-height: 1; }
 .stat-box h4 { font-size: 0.7rem; color: #888; letter-spacing: 1px; margin-bottom: 5px; }
 .stat-box p { font-size: 1.2rem; }
 
-/* --- 7. STICKY STACKING CARDS (THE COOL FEATURE) --- */
+/* --- 7. STICKY STACKING CARDS --- */
 .stack-area { position: relative; padding: 50px 0; }
 .stack-card {
     position: sticky; top: 150px; 
@@ -139,6 +140,61 @@ body.dark-mode .blueprint-wrap img { filter: invert(1); }
 .team-photo-frame { max-width: 600px; margin: 60px auto; padding: 20px; background: #fff; transform: rotate(-2deg); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
 .team-photo-frame img { width: 100%; display: block; }
 .giant-logo { font-family: var(--font-serif); font-size: 8vw; color: var(--line); margin-top: 50px; }
+
+/* --- 10. ADVANCED FEEDBACK ANIMATIONS --- */
+.editorial-form { width: 100%; }
+.form-group { margin-bottom: 40px; position: relative; }
+.form-group label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 2px; color: #888; margin-bottom: 15px; }
+
+/* Staggered Scroll Reveal */
+.scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+.scroll-reveal.active { opacity: 1; transform: translateY(0); }
+.delay-1 { transition-delay: 0.1s; } .delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; } .delay-4 { transition-delay: 0.4s; }
+
+/* Input Focus "Laser Sweep" */
+.input-wrapper { position: relative; width: 100%; }
+.styled-input {
+    width: 100%; background: transparent; border: none; border-bottom: 1px solid var(--line);
+    padding: 15px 0; font-family: var(--font-serif); font-size: 1.5rem; color: var(--text);
+    border-radius: 0;
+}
+.styled-input:focus { outline: none; }
+.focus-line {
+    position: absolute; bottom: 0; left: 0; width: 0%; height: 2px; background: var(--accent);
+    transition: width 0.5s cubic-bezier(0.77, 0, 0.175, 1);
+}
+.styled-input:focus + .focus-line { width: 100%; }
+.styled-input::placeholder { color: var(--text); opacity: 0.3; font-family: var(--font-sans); font-size: 1rem; }
+
+/* Radio Button "Fill" */
+.radio-group { display: flex; gap: 15px; flex-wrap: wrap; margin-top: 10px; }
+.radio-box { 
+    position: relative; cursor: none; overflow: hidden; padding: 10px 25px; 
+    border: 1px solid var(--line); border-radius: 30px; 
+}
+.radio-box input { position: absolute; opacity: 0; cursor: none; }
+.radio-text { position: relative; z-index: 2; font-size: 0.8rem; text-transform: uppercase; transition: color 0.3s; }
+.radio-bg {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: var(--text); 
+    transform: scaleX(0); transform-origin: left; transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1); z-index: 1;
+}
+.radio-box input:checked ~ .radio-bg { transform: scaleX(1); }
+.radio-box input:checked ~ .radio-text { color: var(--bg); }
+
+/* Submit Button Loading */
+.submit-btn {
+    width: 100%; padding: 25px; background: var(--text); color: var(--bg); border: none;
+    font-family: var(--font-sans); letter-spacing: 3px; text-transform: uppercase;
+    margin-top: 20px; position: relative; overflow: hidden;
+}
+.btn-loader {
+    position: absolute; bottom: 0; left: 0; height: 4px; width: 100%; background: var(--accent);
+    transform: translateX(-100%); transition: transform 1.5s linear;
+}
+.submit-btn.loading .btn-loader { transform: translateX(0); }
+.submit-btn:hover { background: #333; }
+.form-status { margin-top: 20px; font-family: var(--font-serif); font-size: 1.1rem; color: var(--accent); height: 30px;}
 
 /* Mobile */
 @media (max-width: 900px) {
