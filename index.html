@@ -24,6 +24,7 @@
             <a href="#context" class="magnetic">Site</a>
             <a href="#problem" class="magnetic">Issues</a>
             <a href="#solution" class="magnetic">Vision</a>
+            <a href="#feedback" class="magnetic">Feedback</a>
         </div>
         <button class="theme-toggle magnetic" id="themeBtn">DARK MODE</button>
     </nav>
@@ -123,7 +124,7 @@
                 </div>
                 <div class="content-col">
                     <div class="blueprint-wrap magnetic-img">
-                        <img src="solution.jpg" alt="Blueprint">
+                        <img src="solution.jpg.jpg" alt="Blueprint">
                     </div>
                     
                     <div class="list-wrap">
@@ -142,9 +143,71 @@
             </div>
         </section>
 
+        <section id="feedback" class="section border-top">
+            <div class="container grid-sidebar">
+                <div class="sidebar-sticky">
+                    <span class="label">04 — Outreach</span>
+                    <div class="mask"><h2>Input<br>Channel</h2></div>
+                    <p style="margin-top: 30px; font-size: 0.9rem; line-height: 1.6; opacity: 0.7;">
+                        Report structural issues or propose interventions.
+                    </p>
+                </div>
+                <div class="content-col">
+                    <form id="feedbackForm" class="editorial-form">
+                        
+                        <div class="form-group scroll-reveal delay-1">
+                            <label for="name">Identifier (Name)</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="name" class="styled-input" placeholder="e.g., K. Vo" required>
+                                <span class="focus-line"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group scroll-reveal delay-2">
+                            <label>Concern Category</label>
+                            <div class="radio-group">
+                                <label class="radio-box">
+                                    <input type="radio" name="topic" value="structural">
+                                    <span class="radio-bg"></span>
+                                    <span class="radio-text">Structural</span>
+                                </label>
+                                <label class="radio-box">
+                                    <input type="radio" name="topic" value="ecological">
+                                    <span class="radio-bg"></span>
+                                    <span class="radio-text">Ecological</span>
+                                </label>
+                                <label class="radio-box">
+                                    <input type="radio" name="topic" value="other" checked>
+                                    <span class="radio-bg"></span>
+                                    <span class="radio-text">General</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group scroll-reveal delay-3">
+                            <label for="message">Field Report</label>
+                            <div class="input-wrapper">
+                                <textarea id="message" class="styled-input" rows="3" placeholder="Detail your observation..." required></textarea>
+                                <span class="focus-line"></span>
+                            </div>
+                        </div>
+
+                        <div class="scroll-reveal delay-4">
+                            <button type="submit" class="submit-btn magnetic">
+                                <span class="btn-txt">TRANSMIT DATA</span>
+                                <span class="btn-loader"></span>
+                            </button>
+                        </div>
+
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
         <section id="team" class="section border-top center-align">
             <div class="container">
-                <span class="label">04 — Operatives</span>
+                <span class="label">05 — Operatives</span>
                 <h2>The Team</h2>
                 
                 <div class="team-photo-frame reveal-scroll">
